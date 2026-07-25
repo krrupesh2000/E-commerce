@@ -54,3 +54,4 @@ Use the following test account for the login flow:
 - Products: https://fakeapi.platzi.com/
 - Authentication: https://fakeapi.platzi.com/en/rest/auth-jwt/
 # E-commerce
+# E-commerce
